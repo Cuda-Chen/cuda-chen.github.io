@@ -37,3 +37,5 @@ You can trigger the skilss with:
 
 For AI agents, it will select this skill if agents thinks
 it is necessary.
+
+Feel free to write your thoughts of using this skill!
