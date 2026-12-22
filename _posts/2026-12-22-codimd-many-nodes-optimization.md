@@ -235,7 +235,7 @@ The following table shows the performance gain of each solution, yielding for at
 The following animation shows the comparision of viewing and editing
 between baseline and my optimization:
 
-![/assets/videos/2026/12/22/golden-10k-side-by-side.webp]()
+![Optimization Comparison Animation](/assets/videos/2026/12/22/golden-10k-side-by-side.webp]
 
 For my optimization, it shows a smooth actions compared to baseline.
 
