@@ -174,7 +174,10 @@ The following table shows the performance gain of each solution, yielding for at
 The following animation shows the comparision of viewing and editing
 between baseline and my optimization:
 
-![Optimization Comparison Animation](/assets/videos/2026/12/22/golden-10k-side-by-side.mp4)
+<video controls playsinline preload="metadata" style="width: 100%; height: auto;">
+  <source src="{{ '/assets/videos/2026/12/22/golden-10k-side-by-side.mp4' | relative_url }}" type="video/mp4">
+  Your browser does not support the video tag. You can <a href="{{ '/assets/videos/2026/12/22/golden-10k-side-by-side.mp4' | relative_url }}">download the video here</a>.
+</video>
 
 For my optimization, it shows a smooth actions compared to baseline.
 
