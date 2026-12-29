@@ -1477,6 +1477,10 @@ other nation on the planet. If you plan a future move, the best advice
 is to first ***visit*** there. Rent a modest apartment for three months.
 Check out the prices of everything from food to real estate.
 
+## Chapter 27 Internation Privacy 101
+
+
+
 ## Some thoughts
 
 ### Alternative Identity
